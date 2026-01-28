@@ -1,0 +1,10 @@
+D:\c#\WFQuanNet\bin\Debug\WFQuanNet.exe.config
+D:\c#\WFQuanNet\bin\Debug\WFQuanNet.exe
+D:\c#\WFQuanNet\bin\Debug\WFQuanNet.pdb
+D:\c#\WFQuanNet\obj\Debug\WFQuanNet.csproj.AssemblyReference.cache
+D:\c#\WFQuanNet\obj\Debug\WFQuanNet.Form1.resources
+D:\c#\WFQuanNet\obj\Debug\WFQuanNet.Properties.Resources.resources
+D:\c#\WFQuanNet\obj\Debug\WFQuanNet.csproj.GenerateResource.cache
+D:\c#\WFQuanNet\obj\Debug\WFQuanNet.csproj.CoreCompileInputs.cache
+D:\c#\WFQuanNet\obj\Debug\WFQuanNet.exe
+D:\c#\WFQuanNet\obj\Debug\WFQuanNet.pdb

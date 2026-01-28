@@ -1,0 +1,5 @@
+D:\c#\WF01\obj\Debug\WF01.csproj.AssemblyReference.cache
+D:\c#\WF01\obj\Debug\WF01.Form1.resources
+D:\c#\WF01\obj\Debug\WF01.Properties.Resources.resources
+D:\c#\WF01\obj\Debug\WF01.csproj.GenerateResource.cache
+D:\c#\WF01\obj\Debug\WF01.csproj.CoreCompileInputs.cache

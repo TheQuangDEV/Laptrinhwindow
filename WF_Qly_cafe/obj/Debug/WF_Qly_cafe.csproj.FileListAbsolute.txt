@@ -1,0 +1,10 @@
+D:\c#\WF_Qly_cafe\bin\Debug\WF_Qly_cafe.exe.config
+D:\c#\WF_Qly_cafe\bin\Debug\WF_Qly_cafe.exe
+D:\c#\WF_Qly_cafe\bin\Debug\WF_Qly_cafe.pdb
+D:\c#\WF_Qly_cafe\obj\Debug\WF_Qly_cafe.csproj.AssemblyReference.cache
+D:\c#\WF_Qly_cafe\obj\Debug\WF_Qly_cafe.Form1.resources
+D:\c#\WF_Qly_cafe\obj\Debug\WF_Qly_cafe.Properties.Resources.resources
+D:\c#\WF_Qly_cafe\obj\Debug\WF_Qly_cafe.csproj.GenerateResource.cache
+D:\c#\WF_Qly_cafe\obj\Debug\WF_Qly_cafe.csproj.CoreCompileInputs.cache
+D:\c#\WF_Qly_cafe\obj\Debug\WF_Qly_cafe.exe
+D:\c#\WF_Qly_cafe\obj\Debug\WF_Qly_cafe.pdb

@@ -1,0 +1,10 @@
+D:\c#\WFQuanlybanhang\bin\Debug\WFQuanlybanhang.exe.config
+D:\c#\WFQuanlybanhang\bin\Debug\WFQuanlybanhang.exe
+D:\c#\WFQuanlybanhang\bin\Debug\WFQuanlybanhang.pdb
+D:\c#\WFQuanlybanhang\obj\Debug\WFQuanlybanhang.csproj.AssemblyReference.cache
+D:\c#\WFQuanlybanhang\obj\Debug\WFQuanlybanhang.Form1.resources
+D:\c#\WFQuanlybanhang\obj\Debug\WFQuanlybanhang.Properties.Resources.resources
+D:\c#\WFQuanlybanhang\obj\Debug\WFQuanlybanhang.csproj.GenerateResource.cache
+D:\c#\WFQuanlybanhang\obj\Debug\WFQuanlybanhang.csproj.CoreCompileInputs.cache
+D:\c#\WFQuanlybanhang\obj\Debug\WFQuanlybanhang.exe
+D:\c#\WFQuanlybanhang\obj\Debug\WFQuanlybanhang.pdb

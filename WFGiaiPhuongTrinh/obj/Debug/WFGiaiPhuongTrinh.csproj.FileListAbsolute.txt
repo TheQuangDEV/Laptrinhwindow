@@ -1,0 +1,10 @@
+D:\c#\WFGiaiPhuongTrinh\bin\Debug\WFGiaiPhuongTrinh.exe.config
+D:\c#\WFGiaiPhuongTrinh\bin\Debug\WFGiaiPhuongTrinh.exe
+D:\c#\WFGiaiPhuongTrinh\bin\Debug\WFGiaiPhuongTrinh.pdb
+D:\c#\WFGiaiPhuongTrinh\obj\Debug\WFGiaiPhuongTrinh.csproj.AssemblyReference.cache
+D:\c#\WFGiaiPhuongTrinh\obj\Debug\WFGiaiPhuongTrinh.Form1.resources
+D:\c#\WFGiaiPhuongTrinh\obj\Debug\WFGiaiPhuongTrinh.Properties.Resources.resources
+D:\c#\WFGiaiPhuongTrinh\obj\Debug\WFGiaiPhuongTrinh.csproj.GenerateResource.cache
+D:\c#\WFGiaiPhuongTrinh\obj\Debug\WFGiaiPhuongTrinh.csproj.CoreCompileInputs.cache
+D:\c#\WFGiaiPhuongTrinh\obj\Debug\WFGiaiPhuongTrinh.exe
+D:\c#\WFGiaiPhuongTrinh\obj\Debug\WFGiaiPhuongTrinh.pdb

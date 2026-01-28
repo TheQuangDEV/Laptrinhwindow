@@ -1,0 +1,10 @@
+D:\c#\VDWF\bin\Debug\VDWF.exe.config
+D:\c#\VDWF\bin\Debug\VDWF.exe
+D:\c#\VDWF\bin\Debug\VDWF.pdb
+D:\c#\VDWF\obj\Debug\VDWF.csproj.AssemblyReference.cache
+D:\c#\VDWF\obj\Debug\VDWF.Form1.resources
+D:\c#\VDWF\obj\Debug\VDWF.Properties.Resources.resources
+D:\c#\VDWF\obj\Debug\VDWF.csproj.GenerateResource.cache
+D:\c#\VDWF\obj\Debug\VDWF.csproj.CoreCompileInputs.cache
+D:\c#\VDWF\obj\Debug\VDWF.exe
+D:\c#\VDWF\obj\Debug\VDWF.pdb

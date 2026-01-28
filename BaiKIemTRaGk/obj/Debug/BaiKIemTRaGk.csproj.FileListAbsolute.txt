@@ -1,0 +1,10 @@
+D:\c#\BaiKIemTRaGk\bin\Debug\BaiKIemTRaGk.exe.config
+D:\c#\BaiKIemTRaGk\bin\Debug\BaiKIemTRaGk.exe
+D:\c#\BaiKIemTRaGk\bin\Debug\BaiKIemTRaGk.pdb
+D:\c#\BaiKIemTRaGk\obj\Debug\BaiKIemTRaGk.csproj.AssemblyReference.cache
+D:\c#\BaiKIemTRaGk\obj\Debug\BaiKIemTRaGk.Form1.resources
+D:\c#\BaiKIemTRaGk\obj\Debug\BaiKIemTRaGk.Properties.Resources.resources
+D:\c#\BaiKIemTRaGk\obj\Debug\BaiKIemTRaGk.csproj.GenerateResource.cache
+D:\c#\BaiKIemTRaGk\obj\Debug\BaiKIemTRaGk.csproj.CoreCompileInputs.cache
+D:\c#\BaiKIemTRaGk\obj\Debug\BaiKIemTRaGk.exe
+D:\c#\BaiKIemTRaGk\obj\Debug\BaiKIemTRaGk.pdb

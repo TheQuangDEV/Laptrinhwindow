@@ -1,0 +1,10 @@
+D:\c#\WF01.1\bin\Debug\WF01.1.exe.config
+D:\c#\WF01.1\bin\Debug\WF01.1.exe
+D:\c#\WF01.1\bin\Debug\WF01.1.pdb
+D:\c#\WF01.1\obj\Debug\WF01.1.csproj.AssemblyReference.cache
+D:\c#\WF01.1\obj\Debug\WF01._1.Form1.resources
+D:\c#\WF01.1\obj\Debug\WF01._1.Properties.Resources.resources
+D:\c#\WF01.1\obj\Debug\WF01.1.csproj.GenerateResource.cache
+D:\c#\WF01.1\obj\Debug\WF01.1.csproj.CoreCompileInputs.cache
+D:\c#\WF01.1\obj\Debug\WF01.1.exe
+D:\c#\WF01.1\obj\Debug\WF01.1.pdb

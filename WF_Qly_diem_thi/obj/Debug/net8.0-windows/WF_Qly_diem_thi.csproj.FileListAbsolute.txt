@@ -1,0 +1,16 @@
+D:\c#\WF_Qly_diem_thi\bin\Debug\net8.0-windows\WF_Qly_diem_thi.exe
+D:\c#\WF_Qly_diem_thi\bin\Debug\net8.0-windows\WF_Qly_diem_thi.deps.json
+D:\c#\WF_Qly_diem_thi\bin\Debug\net8.0-windows\WF_Qly_diem_thi.runtimeconfig.json
+D:\c#\WF_Qly_diem_thi\bin\Debug\net8.0-windows\WF_Qly_diem_thi.dll
+D:\c#\WF_Qly_diem_thi\bin\Debug\net8.0-windows\WF_Qly_diem_thi.pdb
+D:\c#\WF_Qly_diem_thi\obj\Debug\net8.0-windows\WF_Qly_diem_thi.Form1.resources
+D:\c#\WF_Qly_diem_thi\obj\Debug\net8.0-windows\WF_Qly_diem_thi.csproj.GenerateResource.cache
+D:\c#\WF_Qly_diem_thi\obj\Debug\net8.0-windows\WF_Qly_diem_thi.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\WF_Qly_diem_thi\obj\Debug\net8.0-windows\WF_Qly_diem_thi.AssemblyInfoInputs.cache
+D:\c#\WF_Qly_diem_thi\obj\Debug\net8.0-windows\WF_Qly_diem_thi.AssemblyInfo.cs
+D:\c#\WF_Qly_diem_thi\obj\Debug\net8.0-windows\WF_Qly_diem_thi.csproj.CoreCompileInputs.cache
+D:\c#\WF_Qly_diem_thi\obj\Debug\net8.0-windows\WF_Qly_diem_thi.dll
+D:\c#\WF_Qly_diem_thi\obj\Debug\net8.0-windows\refint\WF_Qly_diem_thi.dll
+D:\c#\WF_Qly_diem_thi\obj\Debug\net8.0-windows\WF_Qly_diem_thi.pdb
+D:\c#\WF_Qly_diem_thi\obj\Debug\net8.0-windows\WF_Qly_diem_thi.genruntimeconfig.cache
+D:\c#\WF_Qly_diem_thi\obj\Debug\net8.0-windows\ref\WF_Qly_diem_thi.dll

@@ -1,0 +1,10 @@
+D:\c#\MyNameProject\bin\Debug\MyNameProject.exe.config
+D:\c#\MyNameProject\bin\Debug\MyNameProject.exe
+D:\c#\MyNameProject\bin\Debug\MyNameProject.pdb
+D:\c#\MyNameProject\obj\Debug\MyNameProject.csproj.AssemblyReference.cache
+D:\c#\MyNameProject\obj\Debug\MyNameProject.frmMain.resources
+D:\c#\MyNameProject\obj\Debug\MyNameProject.Properties.Resources.resources
+D:\c#\MyNameProject\obj\Debug\MyNameProject.csproj.GenerateResource.cache
+D:\c#\MyNameProject\obj\Debug\MyNameProject.csproj.CoreCompileInputs.cache
+D:\c#\MyNameProject\obj\Debug\MyNameProject.exe
+D:\c#\MyNameProject\obj\Debug\MyNameProject.pdb

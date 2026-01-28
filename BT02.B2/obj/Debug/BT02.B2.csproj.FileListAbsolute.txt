@@ -1,0 +1,7 @@
+D:\c#\BT02.B2\bin\Debug\BT02.B2.exe.config
+D:\c#\BT02.B2\bin\Debug\BT02.B2.exe
+D:\c#\BT02.B2\bin\Debug\BT02.B2.pdb
+D:\c#\BT02.B2\obj\Debug\BT02.B2.csproj.AssemblyReference.cache
+D:\c#\BT02.B2\obj\Debug\BT02.B2.csproj.CoreCompileInputs.cache
+D:\c#\BT02.B2\obj\Debug\BT02.B2.exe
+D:\c#\BT02.B2\obj\Debug\BT02.B2.pdb
